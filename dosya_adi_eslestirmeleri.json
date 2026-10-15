@@ -1,0 +1,207 @@
+[
+  {
+    "old_name": "COE302 - WEEK 02 - Fundamental OS Concepts.pdf",
+    "new_name": "COE302 - Operating Systems - Week 02 - Fundamental OS Concepts.pdf",
+    "sha256": "f7d687263dbee20a59b9fe14550aa8428afd58821d3502987bf22391ca50081f"
+  },
+  {
+    "old_name": "COE302 - WEEK 03 - Processes and Threads.pdf",
+    "new_name": "COE302 - Operating Systems - Week 03 - Processes and Threads.pdf",
+    "sha256": "1fd9bef08c39be63f7349570cb6bd439f5a4b4e607a18168f1dc9f3941cb6b24"
+  },
+  {
+    "old_name": "COE302 - WEEK 11 - CPU Scheduling I.pdf",
+    "new_name": "COE302 - Operating Systems - Week 11 - CPU Scheduling I.pdf",
+    "sha256": "aa4a129607ddb61c6fa1a14534f2437a5d2f39cde0a365f3e457f52d8a3b9645"
+  },
+  {
+    "old_name": "COE302 - WEEK 13 - Memory Management I.pdf",
+    "new_name": "COE302 - Operating Systems - Week 13 - Memory Management I.pdf",
+    "sha256": "66cab0d60cc9f70633404b86946858ade2117664f6cd094c03bf27973ba2eff0"
+  },
+  {
+    "old_name": "COE302 - WEEK 14 - MEMORY MANAGEMENT II (1).pdf",
+    "new_name": "COE302 - Operating Systems - Week 14 - MEMORY MANAGEMENT II.pdf",
+    "sha256": "02f1be266749945018308037eda46408c182535ccdbeca7aed64e81ad5e9155b"
+  },
+  {
+    "old_name": "COE302 –_ WEEK 12 - CPU Scheduling II.pdf",
+    "new_name": "COE302 - Operating Systems - Week 12 - CPU Scheduling II.pdf",
+    "sha256": "af14023cd2a66ddbbe6b9ec7228695096524af4f5a8a22bdca8e90794c9faca8"
+  },
+  {
+    "old_name": "CSE304 - SAMPLE QUESTIONS.pdf",
+    "new_name": "CSE304 - Software Architecture and Design - SAMPLE QUESTIONS.pdf",
+    "sha256": "1f68a2e386d26db012520157020b4cd34ecf918f7e37e758e7723a614d0339d2"
+  },
+  {
+    "old_name": "CSE304 - WEEK 02 - OBJECT ORIENTED DESIGN I.pdf",
+    "new_name": "CSE304 - Software Architecture and Design - WEEK 02 - OBJECT ORIENTED DESIGN I.pdf",
+    "sha256": "0e074de61646f3be85132ee31e2ea13ed4a28631228a5d4374c2d00700474f68"
+  },
+  {
+    "old_name": "CSE304 - WEEK 03 - OBJECT ORIENTED DESIGN II(1).pdf",
+    "new_name": "CSE304 - Software Architecture and Design - WEEK 03 - OBJECT ORIENTED DESIGN II.pdf",
+    "sha256": "838ac053e7180c7a66c17ba94047cbbe1ed0a83247a852d8080595e7d80e53d8"
+  },
+  {
+    "old_name": "CSE304 - WEEK 04 - DESIGN PATTERNS I - CREATIONAL PATTERNS (1).pdf",
+    "new_name": "CSE304 - Software Architecture and Design - WEEK 04 - DESIGN PATTERNS I - CREATIONAL PATTERNS.pdf",
+    "sha256": "ad297805af5b41ea48f1c10050ffe3eaaf879f9831d0ec293443a3d4d7c309d0"
+  },
+  {
+    "old_name": "CSE304 - WEEK 04 - UML DIAGRAMS II (1).pdf",
+    "new_name": "CSE304 - Software Architecture and Design - WEEK 04 - UML DIAGRAMS II.pdf",
+    "sha256": "cd78cdbd5c4974c5a0c270f7c01f49910b7f1b6fc42b328eb288288c4f5ecbf9"
+  },
+  {
+    "old_name": "CSE304 - WEEK 05 -  SOFTWARE DESIGN PATTERNS II - STURUCTURAL PATTERNS.pdf",
+    "new_name": "CSE304 - Software Architecture and Design - WEEK 05 - SOFTWARE DESIGN PATTERNS II - STRUCTURAL PATTERNS.pdf",
+    "sha256": "8cc259a3438a6589c526eac6bf31cef0954aa1c17a9898ecef5cc11c1293bf32"
+  },
+  {
+    "old_name": "CSE304 - WEEK 11 - SOFTWARE DESIGN PATTERNS III - BEHAVIORAL PATTERNS.pdf",
+    "new_name": "CSE304 - Software Architecture and Design - WEEK 11 - SOFTWARE DESIGN PATTERNS III - BEHAVIORAL PATTERNS.pdf",
+    "sha256": "181c14add7f26a41acfa01a45ae711e2804d16ca753a88e0dbbf34de87300f5e"
+  },
+  {
+    "old_name": "CSE304 - WEEK 13 - SOFTWARE ARCHTIECTURES - I.pdf",
+    "new_name": "CSE304 - Software Architecture and Design - WEEK 13 - SOFTWARE ARCHITECTURES - I.pdf",
+    "sha256": "e8fc5154f62ededd424141ef458d25e0810fc7d907fb8ec45d17b1743d589a37"
+  },
+  {
+    "old_name": "CSE304 - WEEK 14 - SOFTWARE ARCHTIECTURES - II.pdf",
+    "new_name": "CSE304 - Software Architecture and Design - WEEK 14 - SOFTWARE ARCHITECTURES - II.pdf",
+    "sha256": "38306663dfbdc8561dec248111a4c9edcd74574f350c5a91070e825d05a526f0"
+  },
+  {
+    "old_name": "CSE304 - WEEK 15 - MICROSERVICES ARCHITECTURE.pdf",
+    "new_name": "CSE304 - Software Architecture and Design - WEEK 15 - MICROSERVICES ARCHITECTURE.pdf",
+    "sha256": "d471a632f4850e44bf938cec2bc58b777a2d6086a150757f08df52c0e38fd435"
+  },
+  {
+    "old_name": "mp_1_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 01 - Introduction.pdf",
+    "sha256": "e1865df823088f3af0d4601b305bdc64a082098b624728365515577e50367271"
+  },
+  {
+    "old_name": "mp_2_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 02 - Computer System Components.pdf",
+    "sha256": "f5982945b0e3d660f10d43979f44512a77e8eae5fde9ce9a6a382c75f5a9fb8a"
+  },
+  {
+    "old_name": "mp_3_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 03 - System Buses.pdf",
+    "sha256": "fa6a0c7d4b65121b219e72e1ca53f7fd469a174cd88201be95f596744527168b"
+  },
+  {
+    "old_name": "mp_5_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 05 - Jumps and Loops.pdf",
+    "sha256": "cde797f0ebfae4318120760df8c262e527c07e5c3e5a02d33ce29fea0c4c0e53"
+  },
+  {
+    "old_name": "mp_6_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 06 - Arithmetic Instructions.pdf",
+    "sha256": "56264acc142ad5a160e2fa567890a900622b919860a08c8b92f3b49ace4856af"
+  },
+  {
+    "old_name": "mp_7_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 07 - Stack and Flags.pdf",
+    "sha256": "cb2ef3946720f0806833ab3d1f6f6c063c391131b04d55230026d387101fce0b"
+  },
+  {
+    "old_name": "mp_9_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 09 - Logical and Shift Instructions.pdf",
+    "sha256": "9b214127f9613c627e85826357ead6662e07ab7bb7acb587446b6b32e5e9660f"
+  },
+  {
+    "old_name": "mp_10_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 10 - Program Flow Control.pdf",
+    "sha256": "29cbf0576851f0d0012b5efa88b7a04f2b4c958ca7e09296c6f515b9d3c235ad"
+  },
+  {
+    "old_name": "mp_11_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 11 - Segment Architecture and String Instructions.pdf",
+    "sha256": "35d4c5c5470b8b4bf2bf85394a366e994578343099db10d1af7dc9c8c89c95e7"
+  },
+  {
+    "old_name": "mp_12_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 12 - Interrupts - BIOS and DOS Operations.pdf",
+    "sha256": "315c0be7edadd4584b368a0f43e3153a91a2f22d682f389b41e9bb62a9e52720"
+  },
+  {
+    "old_name": "mp_13_eng.pdf",
+    "new_name": "Microprocessors and Embedded Systems - Lecture 13 - MS-DOS File and Folder Operations.pdf",
+    "sha256": "e6acc92c7fd649a94ae5fe98d90df47633b74bcd96662483d1515bade3a1de54"
+  },
+  {
+    "old_name": "22 - Project Management Metodology - Agile.pdf",
+    "new_name": "Project Management - 22 - Agile.pdf",
+    "sha256": "d93af28c8d16d2d5942db43603046749f7111402a91e7ea3822c2deafad6879f"
+  },
+  {
+    "old_name": "23 - Project Management Metodology - Scrum.pdf",
+    "new_name": "Project Management - 23 - Scrum.pdf",
+    "sha256": "3e6f0ef3f585fbc18ddcca665f1dffa3488b0cee7cc4a0e779e7900a7ead4fb8"
+  },
+  {
+    "old_name": "ilovepdf_merged (3).pdf",
+    "new_name": "Project Management - Agile Scrum and Kanban - Merged Notes.pdf",
+    "sha256": "282f68e82f4ce0d2f872cb15bfd932e4c25a51ded6c58be1803a3d05866536f5"
+  },
+  {
+    "old_name": "302OrnekMidterm.pdf",
+    "new_name": "COE302 - Operating Systems - Sample Midterm.pdf",
+    "sha256": "328f427008caed55ba36f072e96a4e6b3f4273898ac62cf35db1d36202379843"
+  },
+  {
+    "old_name": "Lecture1.pdf",
+    "new_name": "System Programming - Lecture 01 - Introduction.pdf",
+    "sha256": "8b3be0e9452c63728d42ccdd4b71264cf4e6b0ef3415500e7957b568bfb55390"
+  },
+  {
+    "old_name": "lecture2 (3).pdf",
+    "new_name": "System Programming - Lecture 02.pdf",
+    "sha256": "ecf587915f13b9e68a4fe96c3b6c2158c23799aabebe76317c3cdbb0938c6286"
+  },
+  {
+    "old_name": "Lecture2.pdf",
+    "new_name": "Computer Architecture - Lecture 02 - Designing for Performance.pdf",
+    "sha256": "70e9020073d6d5adf2c9d50077c4cfbf9988b8a2da567e94b124c7f7a66084dd"
+  },
+  {
+    "old_name": "lecture3.pdf",
+    "new_name": "System Programming - Lecture 03 - Motorola 6800 Assembly Tutorial.pdf",
+    "sha256": "f825e14ae18e44898f37cb76272003035398d50406cdf5fc04163b0ab505955a"
+  },
+  {
+    "old_name": "Lecture4 (2).pdf",
+    "new_name": "System Programming - Lecture 04 - Assemblers.pdf",
+    "sha256": "d9fa343b420d7011ac20d03a5683b28ed476a8a754c4ce911f9bbe5e75397cb4"
+  },
+  {
+    "old_name": "Lecture_5.pdf",
+    "new_name": "System Programming - Lecture 05 - Assembly Delay Subroutines.pdf",
+    "sha256": "e10853e1ff4bf011493a9d077c1c7ea0266c7b71660dffbbb817e2e40cb7c0cf"
+  },
+  {
+    "old_name": "Lecture9.pdf",
+    "new_name": "System Programming - Lecture 09 - Compiler Theory and Interpreters.pdf",
+    "sha256": "a6d2efced15e144dfa3710375e25638776aeb61b278471f0d0ef387dba5149d1"
+  },
+  {
+    "old_name": "Lecture_Notes_8_merged.pdf",
+    "new_name": "CSE303 - Algorithm Analysis - Lecture 08 - Dynamic Programming I - Merged Notes.pdf",
+    "sha256": "8dc9d8d675944e30118a99c8c550516570d378fe44e1394f3a3f324a59d4b2f7"
+  },
+  {
+    "old_name": "linux shell script tutorial.pdf",
+    "new_name": "Linux Shell Scripting - Tutorial.pdf",
+    "sha256": "3ee4af89fd4fa1273112e78421aa034c02738f5edbf37926dcde143ed29348fa"
+  },
+  {
+    "old_name": "Adsız doküman (1).pdf",
+    "new_name": "Ebeveyn Uygulamasi Projesi - Video Akis Plani.pdf",
+    "sha256": "9fddb518b3b255dfac862cafa954fd31f63fa49702891c647b87cfeb6a29b6c9"
+  }
+]
