@@ -421,5 +421,4 @@ Bu belge bir ders notundan ziyade proje sunumu için görev ve konuşma planıd�
 ## Dosya adları kaydı
 
 Önceki ve güncel PDF adları ile içerik doğrulama özetleri [dosya_adi_eslestirmeleri.json](dosya_adi_eslestirmeleri.json) dosyasında bulunur.
-#   U n i v e r s i t y _ C o u r s e _ M a t e r i a l s  
- 
+#
