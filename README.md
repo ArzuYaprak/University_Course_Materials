@@ -1,3 +1,9 @@
+# University Course Materials
+
+Study archive containing 41 PDFs across operating systems, architecture, algorithms, system programming and related courses. This repository is a reference collection rather than a software application. Material authorship remains with the respective authors.
+
+**Türkçe:** Üniversite dersleri için kaynak ve not arşivi. Yazılım projesi olarak değil, öğrenme materyali olarak düzenlenmiştir. Aşağıdaki mevcut dosya dizini korunmuştur.
+
 # Ders materyalleri
 
 Bu klasörde **41 PDF** bulunur. Aşağıdaki konu listeleri PDF içeriklerinden hazırlanmıştır; derslerin tam müfredatını değil, klasörde bulunan materyallerin kapsamını gösterir. Dosya bağlantılarına tıklayarak ilgili PDF’yi açabilirsiniz.
